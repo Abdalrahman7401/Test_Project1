@@ -4,7 +4,7 @@ A small book-store catalogue built with **HTML and CSS**. The page displays a co
 
 ## Preview
 
-![Book Store sample book cover](./Image/أرض_زيكولا.jpg)
+![Book Store sample book cover](./Image/BookStore.png)
 
 ## Features
 
